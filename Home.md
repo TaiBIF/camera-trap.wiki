@@ -1,4 +1,4 @@
-### branching strategy
+### Branching strategy
 
 1. **master**: main development branch. Will merge into _uat_ when ready for public testing.
 2. **dev-[personID]**: personal working branch. **Only the creator can commit to this branch**. Will merge into _master_ when complete. Should be deleted once merged into _master_.
